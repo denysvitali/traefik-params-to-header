@@ -1,0 +1,12 @@
+displayName: Query Params to Headers
+type: middleware
+
+import: github.com/yourorg/traefik-params-to-header
+
+summary: Convert query parameters to request headers
+
+testData:
+  paramToHeader:
+    token: X-Api-Token
+    v: Api-Version
+  removeParams: true
