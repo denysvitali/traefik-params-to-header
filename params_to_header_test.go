@@ -6,7 +6,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	paramstoheader "github.com/yourorg/traefik-params-to-header"
+	paramstoheader "github.com/denysvitali/traefik-params-to-header"
 )
 
 func TestParamsToHeader_BasicConversion(t *testing.T) {
